@@ -1,0 +1,13 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    /* Language and Environment */
+    "target": "es2022",
+    /* Module resolution */
+    "module": "nodenext",
+    "baseUrl": ".", // project root
+    "paths": { "#lib/*": ["src/lib/*"] },
+    "strict": true,
+  },
+  "include": ["src/**/*.ts"],
+}
